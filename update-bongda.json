@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "1.11.4",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.11.4-debug.apk",
-  "changelog": "## Bóng Đá Live v1.11.4 — Nội dung cập nhật\n\n1. Khung chat trên điện thoại còn 20% bề ngang\n2. Chữ chat nhỏ và sát dòng hơn\n3. Hiện được nhiều tin nhắn hơn",
+  "versionCode": 35,
+  "versionName": "1.11.5",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.11.5-debug.apk",
+  "changelog": "## Bóng Đá Live v1.11.5 — Nội dung cập nhật\n\n1. Khung chat tính theo tỉ lệ video thật\n2. Video hết viền đen khi mở chat\n3. Tự hợp mọi tỉ lệ màn hình điện thoại",
   "mandatory": false,
   "minSupportedVersion": 1
 }
