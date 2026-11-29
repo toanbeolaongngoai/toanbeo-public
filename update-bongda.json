@@ -1,0 +1,8 @@
+{
+  "versionCode": 33,
+  "versionName": "1.11.3",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.11.3-debug.apk",
+  "changelog": "## Bóng Đá Live v1.11.3 — Nội dung cập nhật\n\n1. Giao diện tự co theo bề ngang màn hình\n2. Chạy tốt trên điện thoại nằm ngang\n3. Panel chat rộng và chữ gọn trên máy nhỏ\n4. Tự kiểm tra cập nhật OTA",
+  "mandatory": false,
+  "minSupportedVersion": 1
+}
