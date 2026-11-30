@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "1.11.8",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.11.8-debug.apk",
-  "changelog": "## Bóng Đá Live v1.11.8 — Nội dung cập nhật\n\n1. Chat cuộn liên tục không dừng ở 80 tin\n2. Giữ 20 tin mới nhất cho nhẹ máy\n3. Bỏ số đếm tin nhắn ở tiêu đề",
+  "versionCode": 39,
+  "versionName": "1.11.9",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.11.9-debug.apk",
+  "changelog": "## Bóng Đá Live v1.11.9 — Nội dung cập nhật\n\n1. Sửa lỗi không điều khiển được khi trận chỉ có 1 link\n2. Focus tự vào nút Chat hoặc Thoát\n3. Remote bấm OK vào được ngay",
   "mandatory": false,
   "minSupportedVersion": 1
 }
