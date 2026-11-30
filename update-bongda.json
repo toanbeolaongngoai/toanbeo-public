@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "1.11.7",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.11.7-debug.apk",
-  "changelog": "## Bóng Đá Live v1.11.7 — Nội dung cập nhật\n\n1. Sửa lỗi chat colatv báo sai scheme\n2. Chặn URL rỗng khi chưa nhập proxy\n3. Chat colatv lấy lại phòng bình thường",
+  "versionCode": 38,
+  "versionName": "1.11.8",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.11.8-debug.apk",
+  "changelog": "## Bóng Đá Live v1.11.8 — Nội dung cập nhật\n\n1. Chat cuộn liên tục không dừng ở 80 tin\n2. Giữ 20 tin mới nhất cho nhẹ máy\n3. Bỏ số đếm tin nhắn ở tiêu đề",
   "mandatory": false,
   "minSupportedVersion": 1
 }
