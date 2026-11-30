@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "1.11.9",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.11.9-debug.apk",
-  "changelog": "## Bóng Đá Live v1.11.9 — Nội dung cập nhật\n\n1. Sửa lỗi không điều khiển được khi trận chỉ có 1 link\n2. Focus tự vào nút Chat hoặc Thoát\n3. Remote bấm OK vào được ngay",
+  "versionCode": 40,
+  "versionName": "1.12.0",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.12.0-debug.apk",
+  "changelog": "## Bóng Đá Live v1.12.0 — Nội dung cập nhật\n\n1. Thêm chat cho nguồn S8 TV\n2. Đọc tin bằng lịch sử chat, cập nhật mỗi 2 giây\n3. Giữ nguyên chat gavang, giovang, colatv",
   "mandatory": false,
   "minSupportedVersion": 1
 }
