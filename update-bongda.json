@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "1.13.0",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.13.0-debug.apk",
-  "changelog": "## Bóng Đá Live v1.13.0 — Nội dung cập nhật\n\n1. Bảo mật: token theo từng thiết bị\n2. Màn Mã truy cập + Get token\n3. Kích hoạt addon có sẵn, ẩn đường dẫn\n4. Thêm nguồn Xôi Lạc TV",
+  "versionCode": 42,
+  "versionName": "1.13.1",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.13.1-debug.apk",
+  "changelog": "## Bóng Đá Live v1.13.1 — Nội dung cập nhật\n\n1. Tự phát hiện token bị khoá hoặc thiết bị bị xoá\n2. Hiện trạng thái cần kích hoạt lại",
   "mandatory": true,
   "minSupportedVersion": 41
 }
