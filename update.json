@@ -1,8 +1,8 @@
 {
-  "versionCode": 170,
-  "versionName": "0.11.3",
-  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.11.3-debug.apk",
-  "changelog": "## Giải Trí Online v0.11.3\n\n1. Sửa addon không tải được nội dung\n2. Bỏ token cố định khỏi đường dẫn addon\n3. Gửi mã thiết bị ngay từ khi mở app",
+  "versionCode": 171,
+  "versionName": "0.11.4",
+  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.11.4-debug.apk",
+  "changelog": "## Giải Trí Online v0.11.4\n\n1. Tự chuyển addon cũ sang đường dẫn mới\n2. Đường dẫn cũ đã bị khoá, buộc cập nhật",
   "mandatory": true,
   "minSupportedVersion": 1
 }
