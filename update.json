@@ -1,8 +1,8 @@
 {
-  "versionCode": 166,
-  "versionName": "0.10.136",
-  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.10.136-debug.apk",
-  "changelog": "## Giải Trí Online v0.10.136\n\n1. Thêm addon nhanh: gõ mã ngắn (vd kk) thay vì dán cả đường dẫn\n2. Nhập token một lần, máy tự nhớ cho các lần sau",
+  "versionCode": 167,
+  "versionName": "0.11.0",
+  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.11.0-debug.apk",
+  "changelog": "## Giải Trí Online v0.11.0\n\n1. Thêm Mã truy cập theo thiết bị\n2. Addon có sẵn của app, ẩn đường dẫn\n3. Chỉ hiện addon khi đã kích hoạt",
   "mandatory": false,
   "minSupportedVersion": 1
 }
