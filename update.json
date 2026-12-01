@@ -1,8 +1,8 @@
 {
-  "versionCode": 168,
-  "versionName": "0.11.1",
-  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.11.1-debug.apk",
-  "changelog": "## Giải Trí Online v0.11.1\n\n1. Kích hoạt addon có sẵn bằng mã thiết bị\n2. Addon phim đã được bảo vệ token\n3. Sửa lỗi không kích hoạt được KKPhim",
+  "versionCode": 169,
+  "versionName": "0.11.2",
+  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.11.2-debug.apk",
+  "changelog": "## Giải Trí Online v0.11.2\n\n1. Ẩn đường dẫn addon hệ thống\n2. Ẩn nút Sửa với addon hệ thống",
   "mandatory": false,
   "minSupportedVersion": 1
 }

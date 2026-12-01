@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
-  "versionName": "1.14.1",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.14.1-debug.apk",
-  "changelog": "## Bóng Đá Live v1.14.1 — Nội dung cập nhật\n\n1. Bảo mật: addon phim yêu cầu mã thiết bị\n2. Ổn định kích hoạt addon có sẵn",
+  "versionCode": 45,
+  "versionName": "1.14.2",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.14.2-debug.apk",
+  "changelog": "## Bóng Đá Live v1.14.2 — Nội dung cập nhật\n\n1. Ẩn đường dẫn addon hệ thống\n2. Ẩn nút Sửa với addon hệ thống",
   "mandatory": true,
   "minSupportedVersion": 41
 }
