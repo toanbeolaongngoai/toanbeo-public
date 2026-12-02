@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "1.14.7",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.14.7-debug.apk",
-  "changelog": "## Bóng Đá Live v1.14.7 — Nội dung cập nhật\n\n1. Tự bật lại addon khi được duyệt lại",
+  "versionCode": 51,
+  "versionName": "1.14.8",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.14.8-debug.apk",
+  "changelog": "## Bóng Đá Live v1.14.8 — Nội dung cập nhật\n\n1. Card trận đấu vẽ trực tiếp trong app\n2. Hiện danh sách nhanh, không chờ tải ảnh",
   "mandatory": true,
   "minSupportedVersion": 41
 }
