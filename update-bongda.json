@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "1.15.0",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.15.0-debug.apk",
-  "changelog": "## Bóng Đá Live v1.15.0 — Nội dung cập nhật\n\n1. Card trận phong cách mới, có bình luận viên\n2. Bỏ nhãn LIVE trên card\n3. Tên đội và giờ rõ ràng hơn",
+  "versionCode": 54,
+  "versionName": "1.15.1",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.15.1-debug.apk",
+  "changelog": "## Bóng Đá Live v1.15.1 — Nội dung cập nhật\n\n1. Hiện tỉ số ở giữa card\n2. Giờ không còn mất số\n3. Ẩn ký tự lạ trong ô giờ",
   "mandatory": true,
   "minSupportedVersion": 41
 }
