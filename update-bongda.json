@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "1.14.4",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.14.4-debug.apk",
-  "changelog": "## Bóng Đá Live v1.14.4 — Nội dung cập nhật\n\n1. Tự chuyển addon cũ sang đường dẫn mới",
+  "versionCode": 48,
+  "versionName": "1.14.5",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.14.5-debug.apk",
+  "changelog": "## Bóng Đá Live v1.14.5 — Nội dung cập nhật\n\n1. Gộp thiết bị theo máy trong admin\n2. Tự duyệt app khác trên cùng máy",
   "mandatory": true,
   "minSupportedVersion": 41
 }
