@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "1.15.7",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.15.7-debug.apk",
-  "changelog": "## Bóng Đá Live v1.15.7 — Nội dung cập nhật\n\n1. Đọc link phát trong script của trang nguồn\n2. Hiện nội dung trang khi không tìm thấy link",
+  "versionCode": 61,
+  "versionName": "1.15.8",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.15.8-debug.apk",
+  "changelog": "## Bóng Đá Live v1.15.8 — Nội dung cập nhật\n\n1. Gửi đúng header AJAX khi lấy link Xôi Lạc\n2. Thử cookie Cloudflare trước khi mở WebView",
   "mandatory": false,
   "minSupportedVersion": 41
 }
