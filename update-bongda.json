@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "1.15.3",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.15.3-debug.apk",
-  "changelog": "## Bóng Đá Live v1.15.3 — Nội dung cập nhật\n\n1. Sửa chat không cuộn tới tin mới nhất\n2. Giữ được nhiều tin nhắn hơn",
+  "versionCode": 57,
+  "versionName": "1.15.4",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.15.4-debug.apk",
+  "changelog": "## Bóng Đá Live v1.15.4 — Nội dung cập nhật\n\n1. Xôi Lạc TV phát qua WebView\n2. Vượt chặn Cloudflare của CDN nguồn",
   "mandatory": false,
   "minSupportedVersion": 41
 }
