@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "1.15.9",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.15.9-debug.apk",
-  "changelog": "## Bóng Đá Live v1.15.9 — Nội dung cập nhật\n\n1. Hiện khung xác minh nguồn khi phát Xôi Lạc\n2. Chờ Cloudflare xác minh xong mới lấy link",
+  "versionCode": 63,
+  "versionName": "1.16.0",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.16.0-debug.apk",
+  "changelog": "## Bóng Đá Live v1.16.0 — Nội dung cập nhật\n\n1. Xôi Lạc lấy link trực tiếp, phát nhanh\n2. Giữ User-Agent của nguồn khi phát",
   "mandatory": false,
   "minSupportedVersion": 41
 }
