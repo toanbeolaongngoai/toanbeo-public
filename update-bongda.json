@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "1.15.6",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.15.6-debug.apk",
-  "changelog": "## Bóng Đá Live v1.15.6 — Nội dung cập nhật\n\n1. Sửa lỗi Failed to fetch khi giải link Xôi Lạc\n2. Tải segment bằng cookie WebView",
+  "versionCode": 60,
+  "versionName": "1.15.7",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.15.7-debug.apk",
+  "changelog": "## Bóng Đá Live v1.15.7 — Nội dung cập nhật\n\n1. Đọc link phát trong script của trang nguồn\n2. Hiện nội dung trang khi không tìm thấy link",
   "mandatory": false,
   "minSupportedVersion": 41
 }
