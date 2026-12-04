@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "1.16.0",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.16.0-debug.apk",
-  "changelog": "## Bóng Đá Live v1.16.0 — Nội dung cập nhật\n\n1. Xôi Lạc lấy link trực tiếp, phát nhanh\n2. Giữ User-Agent của nguồn khi phát",
+  "versionCode": 64,
+  "versionName": "1.17.0",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.17.0-debug.apk",
+  "changelog": "## Bóng Đá Live v1.17.0 — Nội dung cập nhật\n\n1. Nguồn AntLive tải trực tiếp trên thiết bị\n2. Xôi Gấc: gộp BLV, thêm tỉ số và logo đội\n3. Xôi Lạc: lọc trận đang live, hiện tỉ số và BLV",
   "mandatory": false,
   "minSupportedVersion": 41
 }
