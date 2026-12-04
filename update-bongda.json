@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "1.17.6",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.17.6-debug.apk",
-  "changelog": "## Bóng Đá Live v1.17.6 — Nội dung cập nhật\n\n1. AntLive: sửa lỗi không lấy được link phát",
+  "versionCode": 71,
+  "versionName": "1.17.7",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.17.7-debug.apk",
+  "changelog": "## Bóng Đá Live v1.17.7 — Nội dung cập nhật\n\n1. AntLive: chỉ hiện trận đang phát thật\n2. AntLive: khớp đúng trận để lấy tỉ số và logo",
   "mandatory": false,
   "minSupportedVersion": 41
 }
