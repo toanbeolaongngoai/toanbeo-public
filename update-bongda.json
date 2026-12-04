@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "1.17.0",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.17.0-debug.apk",
-  "changelog": "## Bóng Đá Live v1.17.0 — Nội dung cập nhật\n\n1. Nguồn AntLive tải trực tiếp trên thiết bị\n2. Xôi Gấc: gộp BLV, thêm tỉ số và logo đội\n3. Xôi Lạc: lọc trận đang live, hiện tỉ số và BLV",
+  "versionCode": 65,
+  "versionName": "1.17.1",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.17.1-debug.apk",
+  "changelog": "## Bóng Đá Live v1.17.1 — Nội dung cập nhật\n\n1. AntLive nằm trong danh sách nguồn bóng đá\n2. Gà Vàng 24H hiện logo đội\n3. Phá Làng hiện tỉ số và đúng giờ",
   "mandatory": false,
   "minSupportedVersion": 41
 }
