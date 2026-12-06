@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "1.17.8",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.17.8-debug.apk",
-  "changelog": "## Bóng Đá Live v1.17.8 — Nội dung cập nhật\n\n1. Sửa card trận mất tên 2 đội trên TV",
+  "versionCode": 73,
+  "versionName": "1.18.0",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.18.0-debug.apk",
+  "changelog": "## Bóng Đá Live v1.18.0 — Nội dung cập nhật\n\n1. Nút Get Token Ngay ở màn hình đầu\n2. Tự gửi mã và tự chuyển trang sau khi duyệt\n3. Nguồn AntLive nằm gọn trong addon, ẩn khi chưa có token\n4. Thông báo xác nhận khi thoát app\n5. Sửa phím Back ở màn Nguồn",
   "mandatory": false,
   "minSupportedVersion": 41
 }
