@@ -1,8 +1,8 @@
 {
-  "versionCode": 74,
-  "versionName": "1.18.1",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.18.1-debug.apk",
-  "changelog": "## Bóng Đá Live v1.18.1 — Nội dung cập nhật\n\n1. Mã thiết bị giữ nguyên khi cài lại/cập nhật app\n2. Cài lại app tự nhận lại mã và token cũ",
+  "versionCode": 75,
+  "versionName": "1.18.2",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.18.2-debug.apk",
+  "changelog": "## Bóng Đá Live v1.18.2 — Nội dung cập nhật\n\n1. Mã thiết bị giữ nguyên khi cài lại/cập nhật app\n2. Cài lại app tự nhận lại mã, token và nguồn",
   "mandatory": false,
   "minSupportedVersion": 41
 }
