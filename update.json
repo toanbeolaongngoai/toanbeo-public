@@ -1,8 +1,8 @@
 {
-  "versionCode": 175,
-  "versionName": "0.12.0",
-  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.0-debug.apk",
-  "changelog": "## Giải Trí Online v0.12.0\n\n1. Nút Get Token Ngay ở màn hình đầu\n2. Tự gửi mã và tự chuyển trang sau khi duyệt\n3. Tự kích hoạt addon có sẵn khi máy chưa có addon\n4. Sửa phím Back ở trang Addon\n5. Hộp thoại thoát không nhảy focus ra ngoài",
+  "versionCode": 176,
+  "versionName": "0.12.1",
+  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.1-debug.apk",
+  "changelog": "## Giải Trí Online v0.12.1\n\n1. Mã thiết bị giữ nguyên khi cài lại/cập nhật app\n2. Cài lại app tự nhận lại mã và token cũ",
   "mandatory": true,
   "minSupportedVersion": 1
 }
