@@ -1,8 +1,8 @@
 {
-  "versionCode": 177,
-  "versionName": "0.12.2",
-  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.2-debug.apk",
-  "changelog": "## Giải Trí Online v0.12.2\n\n1. Mã thiết bị giữ nguyên khi cài lại/cập nhật app\n2. Cài lại app tự nhận lại mã và token cũ",
+  "versionCode": 178,
+  "versionName": "0.12.3",
+  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.3-debug.apk",
+  "changelog": "## Giải Trí Online v0.12.3\n\n1. Hiện mã thiết bị cả khi đã được duyệt",
   "mandatory": true,
   "minSupportedVersion": 1
 }
