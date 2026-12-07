@@ -1,8 +1,8 @@
 {
-  "versionCode": 178,
-  "versionName": "0.12.3",
-  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.3-debug.apk",
-  "changelog": "## Giải Trí Online v0.12.3\n\n1. Hiện mã thiết bị cả khi đã được duyệt",
+  "versionCode": 179,
+  "versionName": "0.12.4",
+  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.4-debug.apk",
+  "changelog": "## Giải Trí Online v0.12.4\n\n1. Nhận diện đúng máy ảo / box Android-x86\n2. Giao diện TV ngang trở lại trên LDPlayer",
   "mandatory": true,
   "minSupportedVersion": 1
 }
