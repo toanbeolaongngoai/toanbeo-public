@@ -1,8 +1,8 @@
 {
-  "versionCode": 179,
-  "versionName": "0.12.4",
-  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.4-debug.apk",
-  "changelog": "## Giải Trí Online v0.12.4\n\n1. Nhận diện đúng máy ảo / box Android-x86\n2. Giao diện TV ngang trở lại trên LDPlayer",
+  "versionCode": 180,
+  "versionName": "0.12.5",
+  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.5-debug.apk",
+  "changelog": "## Giải Trí Online v0.12.5 — Nội dung cập nhật\n\n1. Thêm addon Motchill\n2. Tự gửi mã truy cập cho addon Motchill",
   "mandatory": true,
   "minSupportedVersion": 1
 }
