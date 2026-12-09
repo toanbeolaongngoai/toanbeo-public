@@ -1,8 +1,8 @@
 {
-  "versionCode": 182,
-  "versionName": "0.12.7",
-  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.7-debug.apk",
-  "changelog": "## Giải Trí Online v0.12.7 — Nội dung cập nhật\n\n1. Bắt link phim qua hook XHR/fetch\n2. Thêm addon Motchill",
-  "mandatory": true,
+  "versionCode": 183,
+  "versionName": "0.12.8",
+  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.8-debug.apk",
+  "changelog": "## Giải Trí Online v0.12.8 — Nội dung cập nhật\n\n1. Thêm nguồn phim giải mã CryptoJS\n2. Giữ addon Motchill",
+  "mandatory": false,
   "minSupportedVersion": 1
 }
