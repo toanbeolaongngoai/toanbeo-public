@@ -1,8 +1,8 @@
 {
-  "versionCode": 180,
-  "versionName": "0.12.5",
-  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.5-debug.apk",
-  "changelog": "## Giải Trí Online v0.12.5 — Nội dung cập nhật\n\n1. Thêm addon Motchill\n2. Tự gửi mã truy cập cho addon Motchill",
+  "versionCode": 181,
+  "versionName": "0.12.6",
+  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.6-debug.apk",
+  "changelog": "## Giải Trí Online v0.12.6 — Nội dung cập nhật\n\n1. Phát được nguồn phim qua WebView\n2. Thêm addon Motchill",
   "mandatory": true,
   "minSupportedVersion": 1
 }
