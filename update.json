@@ -1,8 +1,8 @@
 {
-  "versionCode": 191,
-  "versionName": "0.12.16",
-  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.16-debug.apk",
-  "changelog": "## Giải Trí Online v0.12.16 — Nội dung cập nhật\n\n1. Nguồn VN2 tự đổi máy chủ khi bị chậm\n2. Chặn quảng cáo giả làm phim",
+  "versionCode": 192,
+  "versionName": "0.12.17",
+  "apkUrl": "https://raw.githubusercontent.com/toanbeolaongngoai/toanbeo-public/main/GiaiTriOnline-v0.12.17-debug.apk",
+  "changelog": "## Giải Trí Online v0.12.17 — Nội dung cập nhật\n\n1. Tự chuyển bản lồng tiếng/phụ đề khi nguồn lỗi\n2. Báo lỗi đúng nguyên nhân",
   "mandatory": false,
   "minSupportedVersion": 1
 }
