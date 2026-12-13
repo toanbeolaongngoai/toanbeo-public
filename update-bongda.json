@@ -1,8 +1,8 @@
 {
-  "versionCode": 77,
-  "versionName": "1.18.4",
-  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.18.4-debug.apk",
-  "changelog": "## Bóng Đá Live v1.18.4 — Nội dung cập nhật\n\n1. Mở app hiện danh sách trận ngay (cache trên máy)\n2. Hiện dần từng nguồn, không chờ nguồn chậm\n3. AntLive tải song song, nhanh hơn",
+  "versionCode": 78,
+  "versionName": "1.18.5",
+  "apkUrl": "https://github.com/toanbeolaongngoai/toanbeo-public/raw/main/BongDaLive-v1.18.5-debug.apk",
+  "changelog": "## Bóng Đá Live v1.18.5 — Nội dung cập nhật\n\n1. Làm mới danh sách chạy ngầm, không nhảy list\n2. Ẩn nguồn không có trận khi đang tải",
   "mandatory": false,
   "minSupportedVersion": 41
 }
